@@ -1,0 +1,141 @@
+/* General Body Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #c8e6a4; /* Light green background */
+}
+
+/* Remove Main Box (now full width) */
+.main-box {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  padding: 15px;
+}
+
+/* Header (Date Navigation) */
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.arrow {
+  font-size: 20px;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.date {
+  font-weight: bold;
+}
+
+/* Section Styling (Expense & Income) */
+.section {
+  margin-bottom: 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.dropdown {
+  cursor: pointer;
+}
+
+/* Card Grid (Items) */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  position: relative;
+}
+
+.card {
+  background-color: #9ed981;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 40px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 14px;
+  margin: 0;
+  color: #0a2a66;
+  font-weight: bold;
+}
+
+/* Add Button (+) */
+.add-btn {
+  position: absolute;
+  right: -15px;
+  bottom: 5px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #9ed981;
+  border: none;
+  font-size: 20px;
+  color: #0a2a66;
+  cursor: pointer;
+}
+
+/* Bottom Navigation (Full Width) */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #d9f5b6;
+  padding: 10px 0;
+  border-top: 1px solid #aaa;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.bottom-nav a {
+  text-align: center;
+  font-size: 12px;
+  color: #000;
+  text-decoration: none; /* Removes underline */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bottom-nav a img {
+  width: 25px;
+  margin-bottom: 3px;
+}
+
+/* Remove unwanted focus outline/arrow */
+.bottom-nav a:focus,
+.bottom-nav a:active,
+.bottom-nav a:visited {
+  outline: none;
+  text-decoration: none;
+}

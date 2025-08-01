@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="budget.css" />
+  <title>Budget Tracker</title>
+</head>
+<body>
+  <div class="container">
+    <!-- Month Navigation -->
+    <div class="header">
+      <span class="arrow">&lt;</span>
+      <span class="date">This Week</span>
+      <span class="arrow">&gt;</span>
+    </div>
+
+    <section class="budget-status">
+      <div class="progress-indicator">
+        <div class="circle">
+          <span>₱0</span>
+        </div>
+      </div>
+      <div class="budget-info">
+        <span>₱0 Spent</span>
+        <span>₱0 Weekly</span>
+      </div>
+    </section>
+
+    <section class="last-period">
+      <h3>Last period remaining</h3>
+      <span class="amount">₱0</span>
+      <p>Do you want to roll over the remaining budget to this period?</p>
+      <div class="buttons">
+        <button class="no">No thanks.</button>
+        <button class="yes">Confirm</button>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="category">
+        <div class="category-header">
+          <img src="./room_service.png" alt="Food & Drink" />
+          <span>Food & Drink</span>
+        </div>
+        <div class="category-info">
+          <span>Weekly: ₱0</span>
+          <span>Spent: ₱0</span>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+      </div>
+
+      <div class="category">
+        <div class="category-header">
+          <img src="./add_home_work.png" alt="Home Bill" />
+          <span>Home Bill</span>
+        </div>
+        <div class="category-info">
+          <span>Weekly: ₱0</span>
+          <span>Spent: ₱0</span>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="#" class="active">
+      <img src="./local_atm.png" alt="Home"><span>Home</span>
+    </a>
+    <a href="#"><img src="./credit_card.png" alt="Account"><span>Account</span></a>
+    <a href="#"><img src="./event_note.png" alt="Transaction"><span>Transaction</span></a>
+    <a href="#"><img src="./directory_sync.png" alt="Budget"><span>Budget</span></a>
+    <a href="#"><img src="./account_circle.png" alt="Profile"><span>Profile</span></a>
+  </nav>
+</body>
+</html>

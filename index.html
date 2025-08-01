@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finance App - Create Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Create Account Page -->
+  <section class="page active" id="createAccount">
+    <div class="container">
+      <img src="./Coin in Hand.png" class="main-icon" alt="Finance Icon">
+      <h2>Create Account</h2>
+
+      <!-- Email Field -->
+      <div class="input-group">
+        <span class="icon"><img src="./emails.png" alt="Email Icon"></span>
+        <input type="email" placeholder="Email address">
+      </div>
+
+      <!-- Password Field -->
+      <div class="input-group">
+        <span class="icon"><img src="./lock.png" alt="Lock Icon"></span>
+        <input type="password" id="password" placeholder="Password">
+        <span class="toggle" onclick="togglePassword('password')">
+          <img src="./Group 69.png" alt="Show Password">
+        </span>
+      </div>
+
+      <!-- Confirm Password Field -->
+      <div class="input-group">
+        <span class="icon"><img src="./lock.png" alt="Lock Icon"></span>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <span class="toggle" onclick="togglePassword('confirmPassword')">
+          <img src="./Group 69.png" alt="Show Password">
+        </span>
+      </div>
+
+      <!-- Create Account Button -->
+      <a href="login.html" class="create-btn">Create Account</a>
+
+      <p>Already have an account? <a href="#" onclick="navigate('login')">Login</a></p>
+    </div>
+  </section>
+
+  <script>
+    function togglePassword(id) {
+      const field = document.getElementById(id);
+      field.type = field.type === "password" ? "text" : "password";
+    }
+
+    function navigate(page) {
+      alert("Navigate to: " + page); // Replace with real navigation logic
+    }
+  </script>
+</body>
+</html>

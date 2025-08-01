@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <section class="page active" id="loginPage">
+        <div class="container">
+            <img src="./Coin in Hand.png" class="main-icon" alt="Finance Icon">
+            <h2>Log In</h2>
+
+            <div class="input-group">
+                <span class="icon"><img src="./emails.png" alt="Email Icon"></span>
+                <input type="email" placeholder="Email address">
+            </div>
+
+            <div class="input-group">
+                <span class="icon"><img src="./lock.png" alt="Lock Icon"></span>
+                <input type="password" id="password" placeholder="Password">
+                <span class="toggle" onclick="togglePassword('password')">
+                    <img src="./Group 69.png" alt="Show Password">
+                </span>
+            </div>
+
+            <div class="options">
+                <label><input type="checkbox"> Remember Me</label>
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <a href="home.html" class="login-btn">Log in</a>
+
+            <p>Don’t have an account? <a href="#" class="signup-link">Sign Up</a></p>
+        </div>
+    </section>
+
+    <script>
+        function togglePassword(id) {
+            const input = document.getElementById(id);
+            input.type = input.type === "password" ? "text" : "password";
+        }
+    </script>
+</body>
+</html>
